@@ -9,7 +9,7 @@ title: Contact
 
 Daniel M. Griffith  
 Assistant Professor  
-Department of Ecology and Evolution  | Turkana Basin Institute
+Department of Ecology and Evolution  | Turkana Basin Institute  
 Stony Brook University   
 Stony Brook, NY 11790    
 E: daniel.griffith@stonybrook.edu   
