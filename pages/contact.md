@@ -8,9 +8,9 @@ title: Contact
 ## Contact details
 
 Daniel M. Griffith  
-Assistant Professor
-Department of Ecology and Evolution
-Stony Brook University 
-Stony Brook, NY 11790  
-E: daniel.griffith@stonybrook.edu 
-W: griffithdan.github.io  
+Assistant Professor  
+Department of Ecology and Evolution  
+Stony Brook University   
+Stony Brook, NY 11790    
+E: daniel.griffith@stonybrook.edu   
+W: griffithdan.github.io    
